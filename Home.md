@@ -23,7 +23,38 @@ For instance, that command gave me this output:
 -I/usr/local/include/opencv -I/usr/local/include
 
 
-http://docs.opencv.org/3.2.0/db/d64/tutorial_load_save_image.html
+http://docs.opencv.org/3.2.0/d4/db1/tutorial_documentation.html
+
+This page show good example how to use latex in doxygen document.
+
+
+http://docs.opencv.org/3.2.0/db/dfa/tutorial_transition_guide.html
+
+describe how to transit from opencv 2.4 to 3.2
+
+Good way to use cv:algorithm
+
+```c++
+// good ways
+Ptr<SomeAlgo> algo = makePtr<SomeAlgo>(...);
+Ptr<SomeAlgo> algo = SomeAlgo::create(...);
+```
+
+It also have a lot machine learning function in ml module. This is rewritten in 3.0
+ocl (opencl) have been hide behind c++ interface
+
+
+## The Core Functionality (core module)
+
+http://docs.opencv.org/3.2.0/d6/d6d/tutorial_mat_the_basic_image_container.html
+
+Mat no need manage memory manually 
+Use reference count for memory management, also assign and copy only copy header,
+not the pointer matrix.
+If users want to copy the matrix, use function clone() or copyTo()
+
+http://docs.opencv.org/3.2.0/db/da5/tutorial_how_to_scan_images.html
+
 
 
 
