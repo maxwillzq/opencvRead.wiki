@@ -1,4 +1,4 @@
-# http://docs.opencv.org/3.2.0/db/df5/tutorial_linux_gcc_cmake.html
+ http://docs.opencv.org/3.2.0/db/df5/tutorial_linux_gcc_cmake.html
 
 ```c++ 
 \\sample codes
@@ -23,7 +23,9 @@ For instance, that command gave me this output:
 -I/usr/local/include/opencv -I/usr/local/include
 
 
-http://docs.opencv.org/3.2.0/d3/d52/tutorial_windows_install.html
+http://docs.opencv.org/3.2.0/db/d64/tutorial_load_save_image.html
+
+
 
 
 
