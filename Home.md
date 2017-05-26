@@ -54,6 +54,17 @@ not the pointer matrix.
 If users want to copy the matrix, use function clone() or copyTo()
 
 http://docs.opencv.org/3.2.0/db/da5/tutorial_how_to_scan_images.html
+example code how to read and scan image https://github.com/opencv/opencv/blob/master/samples/cpp/tutorial_code/core/how_to_scan_images/how_to_scan_images.cpp
+```c++
+#include <opencv2/core.hpp>
+#include <opencv2/core/utility.hpp>
+#include "opencv2/imgcodecs.hpp"
+
+
+
+http://docs.opencv.org/3.2.0/d7/d37/tutorial_mat_mask_operations.html
+
+
 
 
 
