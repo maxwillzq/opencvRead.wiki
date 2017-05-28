@@ -69,7 +69,34 @@ http://docs.opencv.org/3.2.0/d5/d98/tutorial_mat_operations.html
 read grayscale image: Mat img = imread(filename, 0);
 write to filename: imwrite(filename, img);
 use imdecode and imencode to read and write image from/to memory rather than a file.
-Read information at (x,y):  Scalar intensity = img.at<uchar>(Point(x, y));
+Read information at (x,y):  Scalar intensity = img.at<uchar>(Point(x, y));  or img.at<uchar>(y,x);
+
+cvtColor(img, grey, COLOR_BGR2GRAY); //convert color image to grayscale
+
+Change image type from 8UC1 to 32FC1: src.convertTo(dst, CV_32F);
+
+ very useful to see intermediate results of your algorithm during development process. OpenCV provides a convenient way of visualizing images. A 8U image can be shown using:
+
+```c++
+Mat img = imread("image.jpg");
+namedWindow("image", WINDOW_AUTOSIZE);
+imshow("image", img);
+waitKey();
+```
+
+http://docs.opencv.org/3.2.0/d5/dc4/tutorial_adding_images.html
+
+```c++
+#include "opencv2/imgcodecs.hpp"
+#include "opencv2/highgui.hpp"
+#include <iostream>
+...
+  addWeighted( src1, alpha, src2, beta, 0.0, dst);
+   imshow( "Linear Blend", dst );
+   waitKey(0);
+```
+
+
 
 
 
