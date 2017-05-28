@@ -64,6 +64,14 @@ example code how to read and scan image https://github.com/opencv/opencv/blob/ma
 
 http://docs.opencv.org/3.2.0/d7/d37/tutorial_mat_mask_operations.html
 
+http://docs.opencv.org/3.2.0/d5/d98/tutorial_mat_operations.html
+
+read grayscale image: Mat img = imread(filename, 0);
+write to filename: imwrite(filename, img);
+use imdecode and imencode to read and write image from/to memory rather than a file.
+Read information at (x,y):  Scalar intensity = img.at<uchar>(Point(x, y));
+
+
 
 
 
