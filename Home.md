@@ -59,7 +59,7 @@ example code how to read and scan image https://github.com/opencv/opencv/blob/ma
 #include <opencv2/core.hpp>
 #include <opencv2/core/utility.hpp>
 #include "opencv2/imgcodecs.hpp"
-
+```
 
 
 http://docs.opencv.org/3.2.0/d7/d37/tutorial_mat_mask_operations.html
