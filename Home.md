@@ -96,10 +96,75 @@ http://docs.opencv.org/3.2.0/d5/dc4/tutorial_adding_images.html
    waitKey(0);
 ```
 
+http://docs.opencv.org/3.2.0/d3/dc1/tutorial_basic_linear_transform.html
+
+```c++
+for( int y = 0; y < image.rows; y++ ) {
+        for( int x = 0; x < image.cols; x++ ) {
+            for( int c = 0; c < 3; c++ ) {
+                new_image.at<Vec3b>(y,x)[c] =
+                saturate_cast<uchar>( alpha*( image.at<Vec3b>(y,x)[c] ) + beta );
+            }
+        }
+    }
+```
+instead: image.convertTo(new_image, -1, alpha, beta);
+
+
+http://docs.opencv.org/3.2.0/d3/d96/tutorial_basic_geometric_drawing.html
+
+Use cv::Point to define 2D points in an image.
+Use cv::Scalar and why it is useful
+Draw a line by using the OpenCV function cv::line
+Draw an ellipse by using the OpenCV function cv::ellipse
+Draw a rectangle by using the OpenCV function cv::rectangle
+Draw a circle by using the OpenCV function cv::circle
+Draw a filled polygon by using the OpenCV function cv::fillPoly
+
+
+http://docs.opencv.org/3.2.0/df/d61/tutorial_random_generator_and_text.html
+
+http://docs.opencv.org/3.2.0/d8/d01/tutorial_discrete_fourier_transform.html
+
+Usage of functions such as: cv::copyMakeBorder() , cv::merge() , cv::dft() , cv::getOptimalDFTSize() , cv::log() and cv::normalize() .
+
+http://docs.opencv.org/3.2.0/dd/d74/tutorial_file_input_output_with_xml_yml.html
+
+File Input and Output using XML and YAML files. 
+Usage of OpenCV data structures such as cv::FileStorage , cv::FileNode or cv::FileNodeIterator .
+add write and read function
+
+## impage processing module
+
+http://docs.opencv.org/3.2.0/d7/da8/tutorial_table_of_content_imgproc.html
+
+```c++
+#include "opencv2/imgproc.hpp"
+#include "opencv2/imgcodecs.hpp"
+#include "opencv2/highgui.hpp"
+
+using namespace cv;
+```
+
+In this tutorial you will learn how to apply diverse linear filters to smooth images using OpenCV functions such as:
+
+cv::blur
+cv::GaussianBlur
+cv::medianBlur
+cv::bilateralFilter
 
 
 
 
+http://docs.opencv.org/3.2.0/db/d8e/tutorial_threshold.html
+
+```c++
+threshold( src_gray, dst, threshold_value, max_BINARY_value,threshold_type );
+```
+
+http://docs.opencv.org/3.2.0/d2/d2c/tutorial_sobel_derivatives.html
+
+```c++
 
 
 
