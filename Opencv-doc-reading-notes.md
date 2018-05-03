@@ -60,7 +60,20 @@ not the pointer matrix.
 If users want to copy the matrix, use function clone() or copyTo()
 
 http://docs.opencv.org/3.2.0/db/da5/tutorial_how_to_scan_images.html
-example code how to read and scan image https://github.com/opencv/opencv/blob/master/samples/cpp/tutorial_code/core/how_to_scan_images/how_to_scan_images.cpp
+example code how to read and scan image 
+https://github.com/opencv/opencv/blob/master/samples/cpp/tutorial_code/core/how_to_scan_images/how_to_scan_images.cpp
+We have 3 different ways: c style, iterator, and loop
+
+here also show how to use stringstream to read string and output as int
+```c++
+int divideWith = 0; // convert our input string to number - C++ style
+    stringstream s;
+    s << argv[2];
+    s >> divideWith;
+```
+
+
+
 ```c++
 #include <opencv2/core.hpp>
 #include <opencv2/core/utility.hpp>
@@ -69,6 +82,17 @@ example code how to read and scan image https://github.com/opencv/opencv/blob/ma
 
 
 http://docs.opencv.org/3.2.0/d7/d37/tutorial_mat_mask_operations.html
+
+The idea is that we recalculate each pixels value in an image according to a mask matrix (also known as kernel). 
+From a mathematical point of view we make a weighted average, with our specified values.
+Applying such filters are so common in image processing that in OpenCV there exist a function that will take care of applying the mask: filter2D
+'''c++
+ Mat kernel = (Mat_<char>(3,3) <<  0, -1,  0,
+                                   -1,  5, -1,
+                                    0, -1,  0);
+    filter2D( src, dst1, src.depth(), kernel );
+'''
+This function is shorter, less verbose and, because there are some optimizations, it is usually faster than the hand-coded method
 
 http://docs.opencv.org/3.2.0/d5/d98/tutorial_mat_operations.html
 
