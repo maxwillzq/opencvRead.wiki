@@ -114,6 +114,13 @@ imshow("image", img);
 waitKey();
 ```
 
+construct Mat from vector
+```c++
+vector<Point2f> points;
+//... fill the array
+Mat pointsMat = Mat(points);
+```
+
 http://docs.opencv.org/3.2.0/d5/dc4/tutorial_adding_images.html
 
 ```c++
@@ -140,6 +147,7 @@ for( int y = 0; y < image.rows; y++ ) {
 ```
 instead: image.convertTo(new_image, -1, alpha, beta);
 
+saturate_cast is resemble the standard C++ cast operations, such as static_cast<T>() and others. They perform an efficient and accurate conversion from one primitive type to another. 
 
 http://docs.opencv.org/3.2.0/d3/d96/tutorial_basic_geometric_drawing.html
 
@@ -154,7 +162,7 @@ Draw a filled polygon by using the OpenCV function cv::fillPoly
 
 http://docs.opencv.org/3.2.0/df/d61/tutorial_random_generator_and_text.html
 
-http://docs.opencv.org/3.2.0/d8/d01/tutorial_discrete_fourier_transform.html
+https://docs.opencv.org/3.3.1/d8/d01/tutorial_discrete_fourier_transform.html
 
 Usage of functions such as: cv::copyMakeBorder() , cv::merge() , cv::dft() , cv::getOptimalDFTSize() , cv::log() and cv::normalize() .
 
