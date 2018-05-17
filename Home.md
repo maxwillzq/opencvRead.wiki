@@ -1,5 +1,5 @@
 # File type
-'''
+```
 A Mapping of Type to Numbers in OpenCV
 
 C1	C2	C3	C4
@@ -41,4 +41,4 @@ Mat: CV_64FC1，CV_64FC2，CV_64FC3，CV_64FC4
 
 Unsigned 1bit bool
 IplImage: IPL_DEPTH_1U
-'''
+```
