@@ -1,4 +1,4 @@
-# File type
+# Mat File type
 ```
 A Mapping of Type to Numbers in OpenCV
 
